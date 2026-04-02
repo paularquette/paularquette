@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+whoami
+```
+Name                : Paul Arquette
+Topics of Interest  : Ansible, Active Directory, Entra ID, PKI, Powershell, Cybersecurity
+Hobbies             : Fitness, Coding, Trivia Nights, Hiking, Traveling, Listening to Music, Watching Movies
+Certifications      : CISSP
+Currently Learning  : Okta, Ansible, Terraform, Zabbix
+```
+
 <!--
 **paularquette/paularquette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-whoami
+Get-UserInfo -Properties *
 ```
 Name                : Paul Arquette
 Topics of Interest  : Ansible, Active Directory, Entra ID, PKI, Powershell, Cybersecurity
